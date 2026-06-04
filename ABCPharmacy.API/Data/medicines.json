@@ -1,0 +1,82 @@
+[
+  {
+    "Id": 1,
+    "FullName": "Dolo",
+    "Notes": "Fever Medicine",
+    "Expiry": "2026-09-28T17:52:47.971Z",
+    "Quantity": 176,
+    "Price": 99.99,
+    "Brand": "Medico",
+    "CreatedOn": "2026-05-28T17:53:28.0153389Z"
+  },
+  {
+    "Id": 2,
+    "FullName": "Paracetomol",
+    "Notes": "Pain Medicine",
+    "Expiry": "2026-09-28T17:52:47.971Z",
+    "Quantity": 1,
+    "Price": 9.99,
+    "Brand": "Medico",
+    "CreatedOn": "2026-05-28T17:54:06.7003913Z"
+  },
+  {
+    "Id": 3,
+    "FullName": "Tube",
+    "Notes": "Pain Medicine",
+    "Expiry": "2026-05-30T17:52:47.971Z",
+    "Quantity": 0,
+    "Price": 9.99,
+    "Brand": "Medico",
+    "CreatedOn": "2026-05-28T17:54:30.0882596Z"
+  },
+  {
+    "Id": 4,
+    "FullName": "Tube1",
+    "Notes": "Pain Medicine",
+    "Expiry": "2026-05-30T17:52:47.971Z",
+    "Quantity": 1,
+    "Price": 9.99,
+    "Brand": "Medico",
+    "CreatedOn": "2026-05-28T17:54:37.8255552Z"
+  },
+  {
+    "Id": 5,
+    "FullName": "Test111",
+    "Notes": "tteest",
+    "Expiry": "2026-05-30T00:00:00",
+    "Quantity": 90,
+    "Price": 20,
+    "Brand": "test",
+    "CreatedOn": "2026-05-28T19:01:38.6000011Z"
+  },
+  {
+    "Id": 6,
+    "FullName": "Crosin",
+    "Notes": "Cough syrup",
+    "Expiry": "2026-06-29T07:44:10.429Z",
+    "Quantity": 200,
+    "Price": 90,
+    "Brand": "Medico",
+    "CreatedOn": "2026-05-29T07:45:10.4691579Z"
+  },
+  {
+    "Id": 7,
+    "FullName": "Testing",
+    "Notes": "test med",
+    "Expiry": "2026-06-01T00:00:00",
+    "Quantity": 1999,
+    "Price": 20,
+    "Brand": "test",
+    "CreatedOn": "2026-05-29T07:49:44.638286Z"
+  },
+  {
+    "Id": 8,
+    "FullName": "Himalaya",
+    "Notes": "Cough syrup",
+    "Expiry": "2026-07-02T00:00:00",
+    "Quantity": 8,
+    "Price": 22,
+    "Brand": "Him",
+    "CreatedOn": "2026-05-29T07:50:32.5525651Z"
+  }
+]

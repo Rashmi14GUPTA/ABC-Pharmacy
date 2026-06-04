@@ -1,0 +1,92 @@
+[
+  {
+    "SaleId": 1,
+    "MedicineId": 1,
+    "MedicineName": "Dolo",
+    "QuantitySold": 21,
+    "PriceAtSale": 99.99,
+    "TotalAmount": 2099.79,
+    "SaleDate": "2026-05-29T00:07:44.413234+05:30"
+  },
+  {
+    "SaleId": 2,
+    "MedicineId": 2,
+    "MedicineName": "Paracetomol",
+    "QuantitySold": 1,
+    "PriceAtSale": 9.99,
+    "TotalAmount": 9.99,
+    "SaleDate": "2026-05-29T00:19:51.9963491+05:30"
+  },
+  {
+    "SaleId": 3,
+    "MedicineId": 4,
+    "MedicineName": "Tube1",
+    "QuantitySold": 1,
+    "PriceAtSale": 9.99,
+    "TotalAmount": 9.99,
+    "SaleDate": "2026-05-29T00:24:29.9222626+05:30"
+  },
+  {
+    "SaleId": 4,
+    "MedicineId": 1,
+    "MedicineName": "Dolo",
+    "QuantitySold": 3,
+    "PriceAtSale": 99.99,
+    "TotalAmount": 299.97,
+    "SaleDate": "2026-05-29T00:27:18.0851781+05:30"
+  },
+  {
+    "SaleId": 5,
+    "MedicineId": 5,
+    "MedicineName": "Test111",
+    "QuantitySold": 5,
+    "PriceAtSale": 20,
+    "TotalAmount": 100,
+    "SaleDate": "2026-05-29T00:31:48.4755822+05:30"
+  },
+  {
+    "SaleId": 6,
+    "MedicineId": 6,
+    "MedicineName": "Crosin",
+    "QuantitySold": 10,
+    "PriceAtSale": 90,
+    "TotalAmount": 900,
+    "SaleDate": "2026-05-29T13:15:56.2340974+05:30"
+  },
+  {
+    "SaleId": 7,
+    "MedicineId": 8,
+    "MedicineName": "Himalaya",
+    "QuantitySold": 1,
+    "PriceAtSale": 22,
+    "TotalAmount": 22,
+    "SaleDate": "2026-05-29T13:20:53.2035761+05:30"
+  },
+  {
+    "SaleId": 8,
+    "MedicineId": 3,
+    "MedicineName": "Tube",
+    "QuantitySold": 1,
+    "PriceAtSale": 9.99,
+    "TotalAmount": 9.99,
+    "SaleDate": "2026-05-29T13:21:19.4859396+05:30"
+  },
+  {
+    "SaleId": 9,
+    "MedicineId": 3,
+    "MedicineName": "Tube",
+    "QuantitySold": 1,
+    "PriceAtSale": 9.99,
+    "TotalAmount": 9.99,
+    "SaleDate": "2026-05-29T13:21:29.0641421+05:30"
+  },
+  {
+    "SaleId": 10,
+    "MedicineId": 5,
+    "MedicineName": "Test111",
+    "QuantitySold": 5,
+    "PriceAtSale": 20,
+    "TotalAmount": 100,
+    "SaleDate": "2026-05-29T13:22:17.5198982+05:30"
+  }
+]
